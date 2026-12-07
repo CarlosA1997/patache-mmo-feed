@@ -1,18 +1,18 @@
 {
   "station": "Patache",
   "source": "SMTR Patache",
-  "collected_at": "2026-12-07T02:55:06.588469+00:00",
-  "timestamp": "2026-12-06T23:54:48-03:00",
+  "collected_at": "2026-12-07T03:05:14.078123+00:00",
+  "timestamp": "2026-12-07T00:05:08-03:00",
   "observed_at_by_field": {
-    "hs": "2026-12-06T23:45:00.006-03:00",
-    "sea_level": "2026-12-06T23:54:48-03:00",
-    "wind": "2026-12-06T23:54:48-03:00"
+    "hs": "2026-12-07T00:00:00.004-03:00",
+    "sea_level": "2026-12-07T00:05:08-03:00",
+    "wind": "2026-12-07T00:05:08-03:00"
   },
-  "age_min": 0.3,
+  "age_min": 0.1,
   "age_min_by_field": {
-    "hs": 10.1,
-    "sea_level": 0.3,
-    "wind": 0.3
+    "hs": 5.2,
+    "sea_level": 0.1,
+    "wind": 0.1
   },
   "freshness": "verde",
   "freshness_basis": "calculada al recolectar; el consumidor debe recalcularla contra la hora actual",
@@ -22,11 +22,11 @@
   "use_wind": false,
   "discard_wind_reason": "sensor entrega 0/0/0",
   "mmo_values": {
-    "hs_m": 0.444,
-    "sea_level_mm": 975.3,
+    "hs_m": 0.457,
+    "sea_level_mm": 927.3,
     "wind_avg_kt": null,
     "wind_dir_deg": null,
     "temperature_c": null
   },
-  "instruction": "Dato Patache 0.3 min: usar Hs Patache 0.444 m; usar nivel Patache 975.3 mm; no usar viento Patache; mantener EMA Iquique/Armada/modelo."
+  "instruction": "Dato Patache 0.1 min: usar Hs Patache 0.457 m; usar nivel Patache 927.3 mm; no usar viento Patache; mantener EMA Iquique/Armada/modelo."
 }
