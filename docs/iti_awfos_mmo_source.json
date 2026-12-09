@@ -16,16 +16,16 @@
       "Patillos"
     ]
   },
-  "collected_at": "2026-12-09T04:22:31.918675+00:00",
+  "collected_at": "2026-12-09T04:43:39.676880+00:00",
   "model_cycle_utc": "2026-12-08T00:00:00+00:00",
-  "model_cycle_age_h": 28.4,
+  "model_cycle_age_h": 28.7,
   "published_date_utc": "08/12/2026",
   "valid_time_zone": "UTC-3",
   "freshness": "verde",
   "usable": true,
   "use_wave_forecast": true,
   "use_wind_forecast": true,
-  "use_tide_forecast": true,
+  "use_tide_forecast": false,
   "use_gust_forecast": false,
   "use_current_forecast": false,
   "not_observation": "No es lectura en tiempo real del sensor; es pronostico local PRDW/AWFOS de alcance exclusivo ITI.",
@@ -38,15 +38,7 @@
     "tp_s": 12.8,
     "hm0_m": 0.29,
     "swell_alert_sw_w": "Sin Novedad",
-    "swell_alert_nw": "Sin Novedad",
-    "tm_s": 9.16,
-    "tide_m_cd": 1.28,
-    "hmax_m": 0.438,
-    "wave_mean_dir_deg": 330.0,
-    "wave_peak_dir_deg": 332.0,
-    "wind_gust_kt": null,
-    "current_speed": null,
-    "current_dir_deg": null
+    "swell_alert_nw": "Sin Novedad"
   },
   "next_forecast": {
     "valid_at": "2026-12-09T03:00:00-03:00",
@@ -57,15 +49,7 @@
     "tp_s": 12.7,
     "hm0_m": 0.29,
     "swell_alert_sw_w": "Sin Novedad",
-    "swell_alert_nw": "Sin Novedad",
-    "tm_s": 9.22,
-    "tide_m_cd": 0.64,
-    "hmax_m": 0.434,
-    "wave_mean_dir_deg": 330.0,
-    "wave_peak_dir_deg": 332.0,
-    "wind_gust_kt": null,
-    "current_speed": null,
-    "current_dir_deg": null
+    "swell_alert_nw": "Sin Novedad"
   },
   "forecast_48h": [
     {
@@ -77,15 +61,7 @@
       "tp_s": 12.8,
       "hm0_m": 0.29,
       "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 9.16,
-      "tide_m_cd": 1.28,
-      "hmax_m": 0.438,
-      "wave_mean_dir_deg": 330.0,
-      "wave_peak_dir_deg": 332.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
+      "swell_alert_nw": "Sin Novedad"
     },
     {
       "valid_at": "2026-12-09T03:00:00-03:00",
@@ -96,15 +72,7 @@
       "tp_s": 12.7,
       "hm0_m": 0.29,
       "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 9.22,
-      "tide_m_cd": 0.64,
-      "hmax_m": 0.434,
-      "wave_mean_dir_deg": 330.0,
-      "wave_peak_dir_deg": 332.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
+      "swell_alert_nw": "Sin Novedad"
     },
     {
       "valid_at": "2026-12-09T06:00:00-03:00",
@@ -115,15 +83,7 @@
       "tp_s": 12.4,
       "hm0_m": 0.29,
       "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 9.22,
-      "tide_m_cd": 0.46,
-      "hmax_m": 0.432,
-      "wave_mean_dir_deg": 331.0,
-      "wave_peak_dir_deg": 332.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
+      "swell_alert_nw": "Sin Novedad"
     },
     {
       "valid_at": "2026-12-09T09:00:00-03:00",
@@ -134,15 +94,7 @@
       "tp_s": 12.2,
       "hm0_m": 0.32,
       "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 9.77,
-      "tide_m_cd": 0.78,
-      "hmax_m": 0.474,
-      "wave_mean_dir_deg": 332.0,
-      "wave_peak_dir_deg": 332.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
+      "swell_alert_nw": "Sin Novedad"
     },
     {
       "valid_at": "2026-12-09T12:00:00-03:00",
@@ -153,15 +105,7 @@
       "tp_s": 12.0,
       "hm0_m": 0.32,
       "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 9.68,
-      "tide_m_cd": 0.77,
-      "hmax_m": 0.473,
-      "wave_mean_dir_deg": 331.0,
-      "wave_peak_dir_deg": 331.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
+      "swell_alert_nw": "Sin Novedad"
     },
     {
       "valid_at": "2026-12-09T15:00:00-03:00",
@@ -172,15 +116,7 @@
       "tp_s": 11.9,
       "hm0_m": 0.28,
       "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 8.91,
-      "tide_m_cd": 0.45,
-      "hmax_m": 0.421,
-      "wave_mean_dir_deg": 330.0,
-      "wave_peak_dir_deg": 331.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
+      "swell_alert_nw": "Sin Novedad"
     },
     {
       "valid_at": "2026-12-09T18:00:00-03:00",
@@ -191,15 +127,7 @@
       "tp_s": 11.9,
       "hm0_m": 0.28,
       "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 8.79,
-      "tide_m_cd": 0.63,
-      "hmax_m": 0.416,
-      "wave_mean_dir_deg": 330.0,
-      "wave_peak_dir_deg": 331.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
+      "swell_alert_nw": "Sin Novedad"
     },
     {
       "valid_at": "2026-12-09T21:00:00-03:00",
@@ -210,15 +138,7 @@
       "tp_s": 11.8,
       "hm0_m": 0.32,
       "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 9.56,
-      "tide_m_cd": 1.27,
-      "hmax_m": 0.481,
-      "wave_mean_dir_deg": 331.0,
-      "wave_peak_dir_deg": 331.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
+      "swell_alert_nw": "Sin Novedad"
     },
     {
       "valid_at": "2026-12-10T00:00:00-03:00",
@@ -229,15 +149,7 @@
       "tp_s": 11.8,
       "hm0_m": 0.32,
       "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 9.64,
-      "tide_m_cd": 1.37,
-      "hmax_m": 0.485,
-      "wave_mean_dir_deg": 332.0,
-      "wave_peak_dir_deg": 331.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
+      "swell_alert_nw": "Sin Novedad"
     },
     {
       "valid_at": "2026-12-10T03:00:00-03:00",
@@ -248,15 +160,7 @@
       "tp_s": 11.7,
       "hm0_m": 0.28,
       "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 9.47,
-      "tide_m_cd": 0.77,
-      "hmax_m": 0.423,
-      "wave_mean_dir_deg": 331.0,
-      "wave_peak_dir_deg": 331.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
+      "swell_alert_nw": "Sin Novedad"
     },
     {
       "valid_at": "2026-12-10T06:00:00-03:00",
@@ -267,15 +171,7 @@
       "tp_s": 11.4,
       "hm0_m": 0.28,
       "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 9.4,
-      "tide_m_cd": 0.43,
-      "hmax_m": 0.422,
-      "wave_mean_dir_deg": 331.0,
-      "wave_peak_dir_deg": 331.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
+      "swell_alert_nw": "Sin Novedad"
     },
     {
       "valid_at": "2026-12-10T09:00:00-03:00",
@@ -286,15 +182,7 @@
       "tp_s": 15.2,
       "hm0_m": 0.32,
       "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 9.9,
-      "tide_m_cd": 0.68,
-      "hmax_m": 0.483,
-      "wave_mean_dir_deg": 332.0,
-      "wave_peak_dir_deg": 335.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
+      "swell_alert_nw": "Sin Novedad"
     },
     {
       "valid_at": "2026-12-10T12:00:00-03:00",
@@ -305,15 +193,7 @@
       "tp_s": 14.9,
       "hm0_m": 0.3,
       "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 9.59,
-      "tide_m_cd": 0.8,
-      "hmax_m": 0.449,
-      "wave_mean_dir_deg": 331.0,
-      "wave_peak_dir_deg": 335.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
+      "swell_alert_nw": "Sin Novedad"
     },
     {
       "valid_at": "2026-12-10T15:00:00-03:00",
@@ -324,15 +204,7 @@
       "tp_s": 11.0,
       "hm0_m": 0.29,
       "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 9.34,
-      "tide_m_cd": 0.52,
-      "hmax_m": 0.431,
-      "wave_mean_dir_deg": 331.0,
-      "wave_peak_dir_deg": 330.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
+      "swell_alert_nw": "Sin Novedad"
     },
     {
       "valid_at": "2026-12-10T18:00:00-03:00",
@@ -343,15 +215,7 @@
       "tp_s": 10.8,
       "hm0_m": 0.29,
       "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 9.23,
-      "tide_m_cd": 0.56,
-      "hmax_m": 0.435,
-      "wave_mean_dir_deg": 331.0,
-      "wave_peak_dir_deg": 330.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
+      "swell_alert_nw": "Sin Novedad"
     },
     {
       "valid_at": "2026-12-10T21:00:00-03:00",
@@ -362,15 +226,7 @@
       "tp_s": 10.6,
       "hm0_m": 0.29,
       "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 9.16,
-      "tide_m_cd": 1.15,
-      "hmax_m": 0.434,
-      "wave_mean_dir_deg": 331.0,
-      "wave_peak_dir_deg": 330.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
+      "swell_alert_nw": "Sin Novedad"
     },
     {
       "valid_at": "2026-12-11T00:00:00-03:00",
@@ -381,15 +237,7 @@
       "tp_s": 10.5,
       "hm0_m": 0.3,
       "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 9.34,
-      "tide_m_cd": 1.41,
-      "hmax_m": 0.444,
-      "wave_mean_dir_deg": 331.0,
-      "wave_peak_dir_deg": 330.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
+      "swell_alert_nw": "Sin Novedad"
     }
   ],
   "instruction": "Pronostico local ITI valido 2026-12-09T00:00:00-03:00: Hm0 0.29 m, Tp 12.8 s, direccion 330 deg y viento SSW 5.0 kt. Tratar como modelo PRDW/AWFOS solo para ITI, especialmente sitios 3 y 4; no usar como observacion ni extrapolar a otros terminales."
