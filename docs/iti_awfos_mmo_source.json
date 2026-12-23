@@ -16,9 +16,9 @@
       "Patillos"
     ]
   },
-  "collected_at": "2026-12-23T14:23:13.818999+00:00",
+  "collected_at": "2026-12-23T15:25:04.047412+00:00",
   "model_cycle_utc": "2026-12-23T00:00:00+00:00",
-  "model_cycle_age_h": 14.4,
+  "model_cycle_age_h": 15.4,
   "published_date_utc": "23/12/2026",
   "valid_time_zone": "UTC-3",
   "freshness": "verde",
@@ -30,25 +30,6 @@
   "use_current_forecast": false,
   "not_observation": "No es lectura en tiempo real del sensor; es pronostico local PRDW/AWFOS de alcance exclusivo ITI.",
   "current_forecast": {
-    "valid_at": "2026-12-23T09:00:00-03:00",
-    "wind_dir_compass": "ESE",
-    "wind_speed_kt": 1.0,
-    "wind_beaufort": 1,
-    "wave_dir_deg": 331,
-    "tp_s": 8.2,
-    "hm0_m": 0.29,
-    "swell_alert_sw_w": "Sin Novedad",
-    "swell_alert_nw": "Sin Novedad",
-    "tm_s": 8.97,
-    "tide_m_cd": 0.89,
-    "hmax_m": 0.442,
-    "wave_mean_dir_deg": 331.0,
-    "wave_peak_dir_deg": 327.0,
-    "wind_gust_kt": null,
-    "current_speed": null,
-    "current_dir_deg": null
-  },
-  "next_forecast": {
     "valid_at": "2026-12-23T12:00:00-03:00",
     "wind_dir_compass": "W",
     "wind_speed_kt": 3.0,
@@ -67,26 +48,26 @@
     "current_speed": null,
     "current_dir_deg": null
   },
+  "next_forecast": {
+    "valid_at": "2026-12-23T15:00:00-03:00",
+    "wind_dir_compass": "SW",
+    "wind_speed_kt": 5.0,
+    "wind_beaufort": 2,
+    "wave_dir_deg": 330,
+    "tp_s": 8.2,
+    "hm0_m": 0.29,
+    "swell_alert_sw_w": "Sin Novedad",
+    "swell_alert_nw": "Sin Novedad",
+    "tm_s": 8.7,
+    "tide_m_cd": 0.34,
+    "hmax_m": 0.436,
+    "wave_mean_dir_deg": 330.0,
+    "wave_peak_dir_deg": 327.0,
+    "wind_gust_kt": null,
+    "current_speed": null,
+    "current_dir_deg": null
+  },
   "forecast_48h": [
-    {
-      "valid_at": "2026-12-23T09:00:00-03:00",
-      "wind_dir_compass": "ESE",
-      "wind_speed_kt": 1.0,
-      "wind_beaufort": 1,
-      "wave_dir_deg": 331,
-      "tp_s": 8.2,
-      "hm0_m": 0.29,
-      "swell_alert_sw_w": "Sin Novedad",
-      "swell_alert_nw": "Sin Novedad",
-      "tm_s": 8.97,
-      "tide_m_cd": 0.89,
-      "hmax_m": 0.442,
-      "wave_mean_dir_deg": 331.0,
-      "wave_peak_dir_deg": 327.0,
-      "wind_gust_kt": null,
-      "current_speed": null,
-      "current_dir_deg": null
-    },
     {
       "valid_at": "2026-12-23T12:00:00-03:00",
       "wind_dir_compass": "W",
@@ -390,7 +371,26 @@
       "wind_gust_kt": null,
       "current_speed": null,
       "current_dir_deg": null
+    },
+    {
+      "valid_at": "2026-12-25T12:00:00-03:00",
+      "wind_dir_compass": "WSW",
+      "wind_speed_kt": 2.0,
+      "wind_beaufort": 1,
+      "wave_dir_deg": 334,
+      "tp_s": 20.3,
+      "hm0_m": 0.47,
+      "swell_alert_sw_w": "Sin Novedad",
+      "swell_alert_nw": "Sin Novedad",
+      "tm_s": 12.14,
+      "tide_m_cd": 0.87,
+      "hmax_m": 0.708,
+      "wave_mean_dir_deg": 334.0,
+      "wave_peak_dir_deg": 337.0,
+      "wind_gust_kt": null,
+      "current_speed": null,
+      "current_dir_deg": null
     }
   ],
-  "instruction": "Pronostico local ITI valido 2026-12-23T09:00:00-03:00: Hm0 0.29 m, Tp 8.2 s, direccion 331 deg y viento ESE 1.0 kt. Tratar como modelo PRDW/AWFOS solo para ITI, especialmente sitios 3 y 4; no usar como observacion ni extrapolar a otros terminales."
+  "instruction": "Pronostico local ITI valido 2026-12-23T12:00:00-03:00: Hm0 0.3 m, Tp 8.3 s, direccion 331 deg y viento W 3.0 kt. Tratar como modelo PRDW/AWFOS solo para ITI, especialmente sitios 3 y 4; no usar como observacion ni extrapolar a otros terminales."
 }
